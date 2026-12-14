@@ -1,0 +1,68 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Questionnaire\</title>
+
+```
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: #f5f5f5;
+    }
+
+    .container {
+        text-align: center;
+    }
+
+    button {
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        padding: 16px 32px;
+        font-size: 18px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #1d4ed8;
+    }
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<div class="container">
+    <button onclick="startQuestionnaire()">
+        Start questionnaire
+    </button>
+</div>
+
+<script>
+    function startQuestionnaire() {
+        const links = [
+            "https://seochoa.typeform.com/to/rk6MRtfe?typeform-medium=embed-email#rdm_n=1",
+            "https://seochoa.typeform.com/to/rk6MRtfe?typeform-medium=embed-email#rdm_n=2",
+            "https://seochoa.typeform.com/to/rk6MRtfe?typeform-medium=embed-email#rdm_n=3",
+            "https://seochoa.typeform.com/to/rk6MRtfe?typeform-medium=embed-email#rdm_n=4",
+            "https://seochoa.typeform.com/to/rk6MRtfe?typeform-medium=embed-email#rdm_n=5",
+            "https://seochoa.typeform.com/to/rk6MRtfe?typeform-medium=embed-email#rdm_n=6"
+        ];
+
+        // Randomly select one of the five questionnaire versions
+        const randomIndex = Math.floor(Math.random() * links.length);
+
+        // Redirect participant to the selected questionnaire
+        window.location.href = links[randomIndex];
+    }
+</script>
+```
+
+\</body> \</html>

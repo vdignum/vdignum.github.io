@@ -1,0 +1,124 @@
+/*!
+ * Start Bootstrap - Scrolling Nav (https://startbootstrap.com/template-overviews/scrolling-nav)
+ * Copyright 2013-2019 Start Bootstrap
+ * Licensed under MIT (https://github.com/BlackrockDigital/startbootstrap-scrolling-nav/blob/master/LICENSE)
+ */
+header {
+  padding: 150px 0px 15px 0;
+}
+
+section {
+  padding: 100px 0;
+}
+/* MENU */
+.bg-dark {
+    background-color: rgba(0, 0, 0, 0.85)!important;
+}
+/* HEADER */
+.text-white {
+    color: rgb(255, 255, 255)!important;
+}
+.bg-primary {
+    background-color: #000000!important;
+    /*background-image: url("me.png");*/
+    padding-left: 20%;
+}
+.subtitle {
+    text-align: left;
+    font-weight: 400;
+    color: #f8f9fa;
+    font-style: italic;
+}
+.h1, h1 {
+    /*font-family: 'Unica One', cursive;*/
+    /*font-family: 'Khand', sans-serif;*/
+    font-family: 'Nanum Gothic Coding', monospace;
+}
+.nav-link, .navbar-brand {
+    font-family: 'Nanum Gothic Coding', monospace;
+}
+
+/* SECTIONS */
+.extra-section {
+    padding-top: 150px;
+}
+.h2, h2 {
+	color: background-color: #000000!important;
+	text-align: right;
+    /*font-family: 'Unica One', cursive;*/
+    /*font-family: 'Khand', sans-serif;*/
+    font-family: 'Nanum Gothic Coding', monospace;
+}
+.h3, h3 {
+	font-size: 1.25rem;
+	/*font-style: italic;*/
+	padding-top: 25px;
+	margin-bottom: 0px;
+}
+.h4, h4 {
+    font-size: 0.95rem;
+    font-weight: lighter;
+    font-style: italic;
+}
+.lead {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #383d41;
+    margin-bottom: .5rem;
+    text-align: justify;
+}
+
+.navbar>.container, .navbar>.container-fluid {
+    font-size: 1.2rem;
+}
+
+.btn-github {
+    color: #383d41;
+    background-color: #44444400;
+    border-color: rgb(0, 0, 0);
+    margin-left: .5rem;
+    padding: .1rem .25rem;
+    position: sticky;
+    left: 75%;
+}
+.viewon {
+    font-size: small;
+    vertical-align: text-bottom;
+}
+.fa {
+    font-size: x-large!important;
+}
+
+.btn-right {
+    text-align: right;
+}
+.fa-square-root-alt, .fa-python, .fa-chart-bar, .fa-robot, .fa-java, .fa-react, .fa-palette, .fa-heartbeat {
+    font-size: large;
+    margin-right: .5rem;
+}
+
+.cib-arduino, .cib-r, .cib-rstudio {
+    font-size: large;
+    vertical-align: middle;
+    margin-right: .5rem;
+}
+
+.project-icons {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.contact {
+    text-align: center;
+}
+
+/* FOOTER */
+
+.copyleft {
+  display:inline-block;
+  transform: rotate(180deg);
+}
+
+.h3 .btn-xs {
+    text-align: right;
+}
